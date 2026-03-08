@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="220" viewBox="0 0 430 220">
+  <rect width="430" height="220" fill="#0b1220"/>
+
+  <rect x="0" y="165" width="430" height="55" fill="#1f2937"/>
+
+  <ellipse cx="210" cy="95" rx="102" ry="78" fill="#1e293b"/>
+  <ellipse cx="210" cy="95" rx="88" ry="65" fill="#0f172a"/>
+
+  <ellipse cx="210" cy="98" rx="66" ry="50" fill="#7c2d12"/>
+  <ellipse cx="210" cy="99" rx="56" ry="41" fill="#c2410c"/>
+  <ellipse cx="210" cy="100" rx="44" ry="31" fill="#fb923c"/>
+  <ellipse cx="210" cy="101" rx="34" ry="23" fill="#fbbf24"/>
+
+  <path d="M210 125 C198 142, 196 160, 202 180 C205 191, 203 202, 196 214 L224 214 C217 202, 215 191, 218 180 C224 160, 222 142, 210 125 Z" fill="#ea580c"/>
+  <path d="M210 131 C202 145, 202 161, 206 178 C208 188, 207 198, 203 206 L217 206 C213 198, 212 188, 214 178 C218 161, 218 145, 210 131 Z" fill="#fb923c"/>
+
+  <rect x="174" y="205" width="72" height="8" fill="#374151"/>
+  <rect x="182" y="212" width="56" height="6" fill="#4b5563"/>
+
+  <rect x="40" y="35" width="65" height="12" fill="#111827"/>
+  <rect x="325" y="41" width="70" height="12" fill="#111827"/>
+</svg>

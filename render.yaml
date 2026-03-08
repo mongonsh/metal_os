@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: factory-os
+    env: node
+    buildCommand: npm ci && npm run build
+    startCommand: npm run start
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: CACTUS_LLM_URL
+        sync: false
+      - key: CACTUS_API_KEY
+        sync: false
+      - key: CACTUS_MODEL
+        value: gpt-4o-mini
+      - key: SHISA_API_KEY
+        sync: false
+      - key: SHISA_TTS_URL
+        value: https://api.shisa.ai/v1/audio/speech
+      - key: SHISA_TTS_MODEL
+        value: shisa-tts-1
+      - key: SHISA_TTS_VOICE
+        value: alloy
